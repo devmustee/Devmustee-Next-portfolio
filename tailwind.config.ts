@@ -57,6 +57,15 @@ export default {
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
         },
+        "tech-badge": "hsl(var(--tech-badge))",
+        "tech-badge-foreground": "hsl(var(--tech-badge-foreground))",
+      },
+      backgroundImage: {
+        "hero-gradient": "var(--hero-gradient)",
+        "card-gradient": "var(--card-gradient)",
+      },
+      backdropBlur: {
+        'nav': '10px',
       },
       borderRadius: {
         lg: "var(--radius)",
